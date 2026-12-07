@@ -24,7 +24,7 @@ time_axis <- function(input, output, session, verif_data) {
   possible_time_axes <- c(
     "lead_time", "leadtime",
     "valid_dttm", "validdate",
-    "valid_hour"
+    "valid_hour", "valid_ymd"
   )
 
   shiny::observeEvent(verif_data(), {
@@ -185,7 +185,7 @@ time_axis <- function(input, output, session, verif_data) {
           dplyr::any_of(
             c(
               "lead_time", "leadtime", "valid_dttm", "validdate",
-              "fcst_dttm", "fcdate", "valid_hour"
+              "fcst_dttm", "fcdate", "valid_hour", "valid_ymd"
             )
           ),
           ~.x == "All" | grepl(";", .x)

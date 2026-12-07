@@ -95,6 +95,7 @@ meta_colnames <- sort(c(
   "valid_day",
   "valid_hour",
   "valid_minute",
+  "valid_ymd",
   "fcst_model",
   "lead_time",
   "sub_model",
