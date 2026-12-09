@@ -82,7 +82,8 @@ score_colnames <- c(
   "extreme_dependency_score_std_error",
   "symmetric_eds_std_error",
   "extreme_dependency_index_std_error",
-  "symmetric_edi_std_error"
+  "symmetric_edi_std_error",
+  "quantile_coverage"
 )
 
 meta_colnames <- sort(c(
