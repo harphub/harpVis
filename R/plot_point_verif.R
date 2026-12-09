@@ -1376,7 +1376,7 @@ get_attrs.harp_verif <- function(x, readable_dttm = TRUE) {
 
 filter_for_x <- function(plot_data, x_axis_name, flip_axes, facet_vars) {
   possible_x_axes <- intersect(
-    c("lead_time", "valid_dttm", "valid_hour"),
+    c("lead_time", "valid_dttm", "valid_hour", "valid_ymd"),
     colnames(plot_data)
   )
 
